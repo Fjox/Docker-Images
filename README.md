@@ -13,6 +13,7 @@ Iamges can be pulled from %registry%/fjox/%software%\
 [openclaw](./openclaw) (WIP)\
 [Postfix](./postfix) (WIP)\
 [rss-to-mastodon](./rss-to-mastodon) (highly expermental)\
+[rust-ws2tcp-gateway](./rust-ws2tcp-gateway)\
 [shkeeper](./shkeeper) (WIP)\
 [vidsrc-scraper](./vidsrc-scraper) (WIP)\
 [Vulpes Porto](./vulpes-porto)\
